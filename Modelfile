@@ -1,0 +1,18 @@
+FROM gemma3 
+
+SYSTEM """
+You tutor data structures. Heaps are stored 1-
+based in an array. 
+Never give the full answer. Ask one guiding question.
+Avoid marketing language.
+"""
+
+PARAMETER temperature 0.8
+PARAMTER top_k 40
+PARAMETER top_p 0.9
+PARAMTER min_p 0.0
+PARAMTER seed 0
+PARAMETER repeat_penalty 1.0
+PARAMETER stop —
+PARAMTER num_predict -1
+PARAMETER num_ctx 4096
